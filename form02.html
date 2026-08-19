@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Web Development">
+    <meta name="keywords" content="HTML (Part 1)">
+    <meta name="author" content="Kieran">
+    <link rel="stylesheet" href="stylesheets.css">
+    <title> Web Development Survey </title>
+</head>
+
+<body>
+    <form id="survey" method="post" action="http://mercury.swin.edu.au/it000000/cos10005/surveytest.php">
+        <p> <label> Full Name (optional)
+            <input type="text" name="fname" size="20">
+        </label></p>
+
+        <p>
+            Gender:  <br/>
+            <label> Male <input type="radio" name="gender" value="M"></label>
+            <label> Female <input type="radio" name="gender" value="F"></label>
+
+        </p>
+
+        <p> Degree Program:
+            <select id="program" name="program">
+                <option value = "">  --Choose your program--  </option>
+                <option value = "IT"> IT </option>
+                <option value = "Design"> Design</option>
+                <option value = "Media"> Media </option>
+            </select> </p>
+
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+
+    </form>
+
+    <a href="form01.html"> Previous </a>
+    <a href="form03.html"> Next </a>
+</body>
+
+</html>
